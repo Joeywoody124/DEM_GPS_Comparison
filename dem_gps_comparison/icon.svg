@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24" height="24" xmlns="http://www.w3.org/2000/svg">
+  <!-- Mountain shape representing DEM -->
+  <polygon points="4,20 12,8 20,20" fill="#646464" />
+  <!-- GPS points -->
+  <circle cx="12" cy="8" r="2" fill="#ff0000" />
+  <circle cx="8" cy="16" r="2" fill="#ff0000" />
+  <circle cx="16" cy="16" r="2" fill="#ff0000" />
+</svg>

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/plugins/dem_gps_comparison">
+    <file>icon.png</file>
+    <file>icon.svg</file>
+  </qresource>
+</RCC>
